@@ -54,15 +54,11 @@ With 100,000 rolls, every probability laned within 0.1 of the true value, likely
 The true expected value is 1/p = 6 rolls. This can be found with a series, or much faster with first-step analysis. E = (1/6)(1) + (5/6)(1 + E). The simulated probability was 5.98559, falling with 0.1 of true value. 
 
 ### Task 5: de Méré's problem
------Game A-----
-Exact: 0.5177
-Sim: 0.5195
-Diff: 0.0018
------Game B-----
-Exact: 0.4914
-Sim: 0.4934
-Diff: 0.002
-----------
-Most likely to win: Game A
+| Game | Exact | Simulated | Difference |
+|---|---|---|---|
+| A: one die, 4 rolls, at least one 6 | 0.5177 | 0.5195 | 0.0018 |
+| B: two dice, 24 rolls, at least one double 6 | 0.4914 | 0.4934 | 0.0020 |
+
+**More likely to win: Game A**
 
 Game A wins slightly more than half the time and Game B slightly less, even though at first glance the two look equivalent. This implies that getting double 6 is rarer. Both games average 2/3 hits per round, however the chance of 1 get is not equivalent to the average. 
